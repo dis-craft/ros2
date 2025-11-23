@@ -23,7 +23,7 @@ def main(args=None):
     rclpy.init(args=args)
     node = None
     try:
-        node = PublisherNode()
+        node = PublisherNode()   
         rclpy.spin(node)
 
     except (KeyboardInterrupt, ExternalShutdownException):
