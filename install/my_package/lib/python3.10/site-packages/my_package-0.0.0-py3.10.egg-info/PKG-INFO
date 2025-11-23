@@ -1,0 +1,13 @@
+Metadata-Version: 2.1
+Name: my-package
+Version: 0.0.0
+Summary: Simple ROS2 publisher
+Home-page: UNKNOWN
+Maintainer: discraft
+Maintainer-email: discraft@todo.todo
+License: TODO: License declaration
+Platform: UNKNOWN
+Provides-Extra: test
+
+UNKNOWN
+
